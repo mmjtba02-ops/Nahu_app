@@ -18,7 +18,8 @@ jobs:
       - name: Setup Java
         uses: actions/setup-java@v4
         with:
-          distribution: temurin
+          
+distribution: temurin
 java-version: 21
       - name: Prepare Capacitor Web App
         run: |
